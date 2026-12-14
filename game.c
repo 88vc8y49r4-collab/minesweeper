@@ -1,5 +1,6 @@
 #include "game.h"
 
+//初始化棋盘
 void InitBoard(char board[ROWS][COLS], int r, int c, char set)
 {
     int i=0;
@@ -12,12 +13,13 @@ void InitBoard(char board[ROWS][COLS], int r, int c, char set)
     }
 }
 
+//打印棋盘
 void DisplayBoard(char board[ROWS][COLS], int r, int c)
 {
     int i=0;
     printf("-----扫雷-----\n");
     //打印列号
-    for(i=0;i<c;i++)
+    for(i=0;i<=c;i++)
     {
         printf("%d ",i);
     }
@@ -34,6 +36,7 @@ void DisplayBoard(char board[ROWS][COLS], int r, int c)
     printf("\n");
 }
 
+//布置雷
 void SetMine(char mine[ROWS][COLS], int r, int c)
 {
     //随机布置10个雷
